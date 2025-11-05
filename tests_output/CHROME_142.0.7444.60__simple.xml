@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites errors="1"
+            failures="0"
+            tests="1">
+
+  <testsuite name="simple" id="simple"
+    errors="1" failures="0" hostname="" package="simple" skipped="0"
+    tests="1" time="8.396" timestamp="">
+  
+    <testcase name="Hello world " classname="simple" time="8.394" assertions="0">
+    <error message="An error occurred while running .click() command on &lt;body &gt; a&gt;: Timed out while waiting for element &#34;body &gt; a&#34; with &#34;css selector&#34; to be present for 5000 milliseconds." type="error"><![CDATA[
+    Error
+    at Hello world  (D:\NightWatch\nightwatch-starter\tests\simple.js:8:13)
+    ]]></error>
+    
+    </testcase>
+  
+
+  
+    <system-err>
+       NoSuchElementError
+   An error occurred while running .click() command on &lt;body &gt; a&gt;: Timed out while waiting for element &#34;body &gt; a&#34; with &#34;css selector&#34; to be present for 5000 milliseconds.
+
+    Try fixing by :
+    1. Please inspect the html before the step
+    2. Verify if an element with the mentioned selector is present in the DOM tree
+
+    Error location:
+    D:\NightWatch\nightwatch-starter\tests\simple.js:8
+    ––––––––––––––––––––––––––––––––––––––––––––––––––
+     6 | 
+     7 | 
+     8 |     browser.click(&#34;body &gt; a&#34;); 
+     9 | 
+     10 | 
+    ––––––––––––––––––––––––––––––––––––––––––––––––––
+
+    </system-err>
+  
+
+    
+
+  
+  </testsuite>
+</testsuites>
